@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap');
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #0d1410;
+  color: #f0f0f0;
+  font-family: 'Inter', Arial, sans-serif;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 16px 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  font-weight: 700;
+}
+
+a {
+  color: #2ecc71;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 60px 0;
+  border-bottom: 1px solid #1e2b23;
+}
+
+.section-title {
+  color: #d4af37; 
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #0d1410;
+  border-bottom: 1px solid #1e2b23;
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+}
+
+.navbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-logo {
+  font-weight: bold;
+  color: #2ecc71;
+  font-size: 1.2rem;
+}
+
+.navbar-links a {
+  margin-left: 20px;
+  color: #f0f0f0;
+}
+
+.navbar-links a:hover {
+  color: #2ecc71;
+}
+
+/* Hero */
+.hero {
+  padding: 80px 0;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+
+.hero-text {
+  color: #c9c9c9;
+  max-width: 500px;
+  margin-bottom: 24px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #2ecc71;
+  color: #0d1410;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #d4af37;
+  color: #0d1410;
+}
+
+/* Skills */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill-badge {
+  background-color: #16241b;
+  border: 1px solid #2ecc71;
+  color: #2ecc71;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+/* Projects */
+.projects-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.project-card {
+  background-color: #16241b;
+  border: 1px solid #1e2b23;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.project-card h3 {
+  color: #d4af37;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 30px 0;
+  color: #8a9a90;
+  font-size: 0.9rem;
+}
+
+.hero-photo {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #2ecc71;
+  filter: grayscale(1);
+  transition: filter 4s ease;
+}
+
+.hero-photo:hover {
+  filter: grayscale(0);
+}
